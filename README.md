@@ -1,4 +1,16 @@
-## Hi there 👋
+# Hi, I'm Sanjayram 👋
+Software developer building mobile and web apps with Flutter, TypeScript and Python.
+
+### What I'm working on
+- **FamSafe**: family safety app (Dart / Flutter)
+- **Voluntess**: volunteer management platform (TypeScript)
+- **Face Extraction App**: Streamlit, OpenCV and MediaPipe
+
+### Tech stack
+Dart · Flutter · TypeScript · React · Python · HTML/CSS/JS
+
+### Connect
+[Portfolio](https://your-portfolio-link) 
 
 <!--
 **sanjayramkumarm-ai/sanjayramkumarm-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
