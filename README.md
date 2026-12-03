@@ -10,7 +10,7 @@ Software developer building mobile and web apps with Flutter, TypeScript and Pyt
 Dart · Flutter · TypeScript · React · Python · HTML/CSS/JS
 
 ### Connect
-[Portfolio](https://sanjayram-portfolio.vercel.app/) 
+[Portfolio](https://sanjayram-portfolio-three.vercel.app) 
 
 <!--
 **sanjayramkumarm-ai/sanjayramkumarm-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
