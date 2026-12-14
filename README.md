@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>## About
+-  <em><em>
 
 - 👨‍💻 Full-stack and mobile developer based in Chennai, India
 - 🛠️ Core skills: TypeScript, React, Next.js, Node.js, Flutter
