@@ -3,7 +3,13 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>## About
+
+- 👨‍💻 Full-stack and mobile developer based in Chennai, India
+- 🛠️ Core skills: TypeScript, React, Next.js, Node.js, Flutter
+- 🤖 Exploring AI integration in web and mobile apps
+- 🚀 Looking for internships and entry-level roles
+- 📫 Reach me at: **SANJAYRAMKUMAR.M@GMAIL.COM**</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
